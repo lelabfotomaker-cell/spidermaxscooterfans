@@ -12,13 +12,9 @@
 		<link rel="stylesheet" href="style/print.css?2022-1-7-0" media="print" />
 		<link rel="stylesheet" href="style/style.css?2022-1-7-0" media="screen,print" />
 		<link rel="stylesheet" href="style/template.css?2022-1-7-0" media="screen" />
-		
-		<link rel="stylesheet" href="pluginAppObj/imFooter_pluginAppObj_08/custom.css" media="screen, print" />
-		<link rel="stylesheet" href="pcss/imsearch.css?2022-1-7-0-639143658921077676" media="screen,print" />
+		<link rel="stylesheet" href="pcss/imsearch.css?2022-1-7-0-639143688951477311" media="screen,print" />
 		<script src="res/jquery.js?2022-1-7-0"></script>
 		<script src="res/x5engine.js?2022-1-7-0" data-files-version="2022-1-7-0"></script>
-		
-		<script src="pluginAppObj/imFooter_pluginAppObj_08/main.js"></script>
 		<script>
 			window.onload = function(){ checkBrowserCompatibility('Il Browser che stai utilizzando non supporta le funzionalità richieste per visualizzare questo Sito.','Il Browser che stai utilizzando potrebbe non supportare le funzionalità richieste per visualizzare questo Sito.','[1]Aggiorna il tuo browser[/1] oppure [2]procedi ugualmente[/2].','http://outdatedbrowser.com/'); };
 			x5engine.utils.currentPagePath = 'imsearch.php';
@@ -47,39 +43,39 @@
 Home Page		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/the-garage.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-direttivo.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="the-garage.html">
-The Garage		</a>
+		<a class="label" href="il-direttivo.html">
+il Direttivo		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/bikes.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/i-nostri-scooter.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="bikes.html">
-Bikes		</a>
+		<a class="label" href="i-nostri-scooter.html">
+i nostri Scooter		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/apparel.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-mio-garage.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="apparel.html">
-Apparel		</a>
+		<a class="label" href="il-mio-garage.html">
+il mio Garage		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/shop.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/acquista-gadget.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="shop.html">
-Shop		</a>
+		<a class="label" href="acquista-gadget.html">
+Acquista Gadget		</a>
 </div>
 </div>
-	</li><li class="imMnMnLast imPage" data-link-paths=",/contacts.html">
+	</li><li class="imMnMnLast imPage" data-link-paths=",/contatti.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="contacts.html">
-Contacts		</a>
+		<a class="label" href="contatti.html">
+Contatti		</a>
 </div>
 </div>
 	</li></ul></div></div><!-- UNSEARCHABLE END --><script>
@@ -110,39 +106,39 @@ $(function () {$('#imHeader_imMenuObject_06_container ul li').not('.imMnMnSepara
 Home Page		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/the-garage.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-direttivo.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="the-garage.html">
-The Garage		</a>
+		<a class="label" href="il-direttivo.html">
+il Direttivo		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/bikes.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/i-nostri-scooter.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="bikes.html">
-Bikes		</a>
+		<a class="label" href="i-nostri-scooter.html">
+i nostri Scooter		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/apparel.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-mio-garage.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="apparel.html">
-Apparel		</a>
+		<a class="label" href="il-mio-garage.html">
+il mio Garage		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/shop.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/acquista-gadget.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="shop.html">
-Shop		</a>
+		<a class="label" href="acquista-gadget.html">
+Acquista Gadget		</a>
 </div>
 </div>
-	</li><li class="imMnMnLast imPage" data-link-paths=",/contacts.html">
+	</li><li class="imMnMnLast imPage" data-link-paths=",/contatti.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="contacts.html">
-Contacts		</a>
+		<a class="label" href="contatti.html">
+Contatti		</a>
 </div>
 </div>
 	</li></ul></div></div><!-- UNSEARCHABLE END --><script>
@@ -173,39 +169,39 @@ $(function () {$('#imStickyBar_imMenuObject_01_container ul li').not('.imMnMnSep
 Home Page		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/the-garage.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-direttivo.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="the-garage.html">
-The Garage		</a>
+		<a class="label" href="il-direttivo.html">
+il Direttivo		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/bikes.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/i-nostri-scooter.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="bikes.html">
-Bikes		</a>
+		<a class="label" href="i-nostri-scooter.html">
+i nostri Scooter		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/apparel.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/il-mio-garage.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="apparel.html">
-Apparel		</a>
+		<a class="label" href="il-mio-garage.html">
+il mio Garage		</a>
 </div>
 </div>
-	</li><li class="imMnMnMiddle imPage" data-link-paths=",/shop.html">
+	</li><li class="imMnMnMiddle imPage" data-link-paths=",/acquista-gadget.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="shop.html">
-Shop		</a>
+		<a class="label" href="acquista-gadget.html">
+Acquista Gadget		</a>
 </div>
 </div>
-	</li><li class="imMnMnLast imPage" data-link-paths=",/contacts.html">
+	</li><li class="imMnMnLast imPage" data-link-paths=",/contatti.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="contacts.html">
-Contacts		</a>
+		<a class="label" href="contatti.html">
+Contatti		</a>
 </div>
 </div>
 	</li></ul></div></div><!-- UNSEARCHABLE END --><script>
@@ -245,31 +241,13 @@ $(function () {$('#imSideBar_imMenuObject_01_container ul li').not('.imMnMnSepar
 	</div>
 
 </div>
-</div><div id="imFooter_imTextObject_05_wrapper" class="template-object-wrapper"><div id="imFooter_imTextObject_05">
-	<div data-index="0"  class="text-tab-content grid-prop current-tab "  id="imFooter_imTextObject_05_tab0" style="opacity: 1; ">
-		<div class="text-inner">
-			<div><span class="cf1">Lorem Ipsum </span></div><div><div><span class="cf1">Dolor sit amet, 12 </span></div><div><span class="cf1">12345 Consectetur</span></div><div><div><span class="cf1">+ 00 01 23 45 67</span></div></div></div><div><div><span class="cf1">info@example.com</span></div></div>
-		</div>
-	</div>
-
-</div>
-</div><div id="imFooter_imObjectTitle_06_wrapper" class="template-object-wrapper"><div id="imFooter_imObjectTitle_06"><span id ="imFooter_imObjectTitle_06_text" ><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)">Best</a></span></div></div><div id="imFooter_imObjectTitle_07_wrapper" class="template-object-wrapper"><div id="imFooter_imObjectTitle_07"><span id ="imFooter_imObjectTitle_07_text" ><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)">BIKES</a></span></div></div><div id="imFooter_pluginAppObj_08_wrapper" class="template-object-wrapper"><!-- Social Icons v.17 --><div id="imFooter_pluginAppObj_08">
-            <div id="soc_imFooter_pluginAppObj_08">
-                <div class="wrapper horizontal flat none">
-                	<div class='social-icon flat'><a href='https://fb.me/Incomedia' target='_blank'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M57,93V54H70.14l2-15H57V29.09c0-4.39.94-7.39,7.24-7.39H72V8.14a98.29,98.29,0,0,0-11.6-.6C48.82,7.54,41,14.61,41,27.59V39H27V54H41V93H57Z"/></svg><span class='fallbacktext'>Fb</span></a></div><div class='social-icon flat'><a href='https://www.youtube.com/user/incomedia' target='_blank'><svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g><path d="M89.2,34S88.42,28.49,86,26.06c-3-3.19-6.45-3.14-8-3.32C66.81,21.93,50,22,50,22h0s-16.79-.07-28,0.74c-1.56.19-5,.17-8,3.36C11.58,28.53,10.8,34,10.8,34A120.47,120.47,0,0,0,10,47V53A121,121,0,0,0,10.8,66s0.78,5.51,3.18,7.94c3,3.19,7,3.09,8.82,3.42,6.4,0.61,27.2.8,27.2,0.8s16.81,0,28-.83a11.44,11.44,0,0,0,8-3.39C88.42,71.48,89.2,66,89.2,66A121.16,121.16,0,0,0,90,53V47A121.16,121.16,0,0,0,89.2,34ZM41.74,60.38V37.9L63.35,49.18Z"/></g></svg><span class='fallbacktext'>Yt</span></a></div>
-                </div>
-
-            </div>
-                <script>
-                    socialicons_imFooter_pluginAppObj_08();
-                </script>
-        </div></div></div>
+</div><div id="imFooter_imObjectTitle_06_wrapper" class="template-object-wrapper"><div id="imFooter_imObjectTitle_06"><span id ="imFooter_imObjectTitle_06_text" ><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)">noi siamo</a></span></div></div><div id="imFooter_imObjectTitle_07_wrapper" class="template-object-wrapper"><div id="imFooter_imObjectTitle_07"><span id ="imFooter_imObjectTitle_07_text" ><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)">SPIDERMAXSCOOTERFANS</a></span></div></div></div>
 					</footer>
 				</div>
 				<span class="imHidden"><a href="#imGoToCont" title="Rileggi i contenuti della pagina">Torna ai contenuti</a></span>
 			</div>
 		</div>
-		<script src="cart/x5cart.js?2022-1-7-0-639143658921077676"></script>
+		<script src="cart/x5cart.js?2022-1-7-0-639143688951487359"></script>
 		<noscript class="imNoScript"><div class="alert alert-red">Per poter utilizzare questo sito è necessario attivare JavaScript.</div></noscript>
 	</body>
 </html>

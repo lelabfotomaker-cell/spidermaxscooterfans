@@ -7,85 +7,31 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/the-garage.html</loc>
+		<loc>http://localhost/il-mio-garage.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/bikes.html</loc>
+		<loc>http://localhost/i-nostri-scooter.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/apparel.html</loc>
+		<loc>http://localhost/il-direttivo.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/shop.html</loc>
+		<loc>http://localhost/acquista-gadget.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/contacts.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/bike01.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/tshirt01.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/bike02.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/bike03.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/tshirt02.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/tshirt03.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/others01.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/others02.html</loc>
-		<lastmod>2026-05-14</lastmod>
-		<changefreq>monthly</changefreq>
-		<priority>0.5</priority>
-	</url>
-	<url>
-		<loc>http://localhost/others03.html</loc>
+		<loc>http://localhost/contatti.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
