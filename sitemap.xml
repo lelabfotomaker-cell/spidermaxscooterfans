@@ -7,31 +7,67 @@
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/il-mio-garage.html</loc>
+		<loc>http://localhost/the-garage.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/i-nostri-scooter.html</loc>
+		<loc>http://localhost/bikes.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/il-direttivo.html</loc>
+		<loc>http://localhost/apparel.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/acquista-gadget.html</loc>
+		<loc>http://localhost/shop.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
-		<loc>http://localhost/contatti.html</loc>
+		<loc>http://localhost/contacts.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/tshirt01.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/tshirt02.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/tshirt03.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/others01.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/others02.html</loc>
+		<lastmod>2026-05-14</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/others03.html</loc>
 		<lastmod>2026-05-14</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
